@@ -31,3 +31,6 @@
 * Expert Systems
 
 ![](https://www.safaribooksonline.com/library/view/artificial-intelligence-with/9781786464392/graphics/image_01_004.jpg)
+
+* Games
+* Robotics

@@ -34,3 +34,11 @@
 
 * Games
 * Robotics
+
+### Branches of AI
+* Machine learning & pattern recognition
+* Logic-based AI
+* Search
+* Knowledge representation
+* Planning
+* Genetic programming

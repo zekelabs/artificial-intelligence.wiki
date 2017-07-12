@@ -25,4 +25,9 @@
 * Think and respond to situations based on the conditions in real time.
 
 ### Applications of AI
-++-
+* Computer Vision
+* Natural Language Processing
+* Speech Recognition
+* Expert Systems
+
+![](https://www.safaribooksonline.com/library/view/artificial-intelligence-with/9781786464392/graphics/image_01_004.jpg)

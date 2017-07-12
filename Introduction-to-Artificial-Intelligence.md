@@ -23,3 +23,6 @@
 * Index and organize data in a way that allows us to derive insights.
 * Learn from new data and update constantly using the right learning algorithms.
 * Think and respond to situations based on the conditions in real time.
+
+### Applications of AI
+++-

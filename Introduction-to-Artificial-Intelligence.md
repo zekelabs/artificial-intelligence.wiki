@@ -15,3 +15,11 @@
 * The data is unorganized and chaotic.
 * Knowledge derived from this data has to be updated constantly because the data itself keeps changing.
 * The sensing and actuation has to happen in real time with high precision.
+
+#### So far, only brain is capable to do this. We want machine to augment with this
+
+* Handle large amounts of data in an efficient way. With the advent of Cloud Computing, we are now able to store huge amounts of data.
+* Ingest data simultaneously from multiple sources without any lag.
+* Index and organize data in a way that allows us to derive insights.
+* Learn from new data and update constantly using the right learning algorithms.
+* Think and respond to situations based on the conditions in real time.

@@ -7,5 +7,11 @@
 
 ### Why do we need to study AI?
 
+![](https://www.safaribooksonline.com/library/view/artificial-intelligence-with/9781786464392/graphics/image_01_002.jpg)
 
-
+#### One of the main reasons we want to study AI is to automate many things. We live in a world where:
+* We deal with huge and insurmountable amounts of data. The human brain can't keep track of so much data.
+* Data originates from multiple sources simultaneously.
+* The data is unorganized and chaotic.
+* Knowledge derived from this data has to be updated constantly because the data itself keeps changing.
+* The sensing and actuation has to happen in real time with high precision.

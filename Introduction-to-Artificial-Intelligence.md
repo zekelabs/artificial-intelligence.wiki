@@ -46,3 +46,12 @@
 ### Defining Intelligence using Turing Test
 * To test if a computer can mimic human behaviour.
 ![](https://www.safaribooksonline.com/library/view/artificial-intelligence-with/9781786464392/graphics/image_01_007.jpg)
+
+The machine needs to be well versed with the following things
+* NLP 
+* Knowledge Representation 
+* Reasoning
+* Machine Learning
+
+### Making machine think like humans
+![](https://www.safaribooksonline.com/library/view/artificial-intelligence-with/9781786464392/graphics/image_01_008.jpg)

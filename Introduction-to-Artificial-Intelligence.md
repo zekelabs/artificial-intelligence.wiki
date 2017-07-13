@@ -42,3 +42,7 @@
 * Knowledge representation
 * Planning
 * Genetic programming
+
+### Defining Intelligence using Turing Test
+* To test if a computer can mimic human behaviour.
+![](https://www.safaribooksonline.com/library/view/artificial-intelligence-with/9781786464392/graphics/image_01_007.jpg)

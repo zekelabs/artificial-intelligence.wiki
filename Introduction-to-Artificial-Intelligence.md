@@ -60,3 +60,9 @@ The machine needs to be well versed with the following things
 Rationality - Doing right thing in a given circumstances.
 Rational Agent - Agents/Robots which are rational.
  ![](https://www.safaribooksonline.com/library/view/artificial-intelligence-with/9781786464392/graphics/image_01_009.jpg)
+
+### Building an intelligent agent
+* There are many ways to impart intelligence to an agent - machine learning, stored knowledge, rules etc.
+* Imparting intelligence to an agent through data & training
+
+![](https://www.safaribooksonline.com/library/view/artificial-intelligence-with/9781786464392/graphics/image_01_010.jpg)

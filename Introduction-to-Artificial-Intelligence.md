@@ -55,3 +55,8 @@ The machine needs to be well versed with the following things
 
 ### Making machine think like humans
 ![](https://www.safaribooksonline.com/library/view/artificial-intelligence-with/9781786464392/graphics/image_01_008.jpg)
+
+### Building rational agents
+Rationality - Doing right thing in a given circumstances.
+Rational Agent - Agents/Robots which are rational.
+ ![](https://www.safaribooksonline.com/library/view/artificial-intelligence-with/9781786464392/graphics/image_01_009.jpg)
